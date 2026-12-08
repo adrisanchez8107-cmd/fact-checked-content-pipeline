@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Lo que generan los agentes al usarlo
+trabajo/*
+!trabajo/.gitkeep

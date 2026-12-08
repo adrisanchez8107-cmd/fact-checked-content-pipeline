@@ -1,0 +1,26 @@
+{
+  "carpeta_trabajo": "trabajo",
+  "idioma": "es",
+  "decimal": ",",
+  "pais_de_busqueda": "España",
+  "lector": "Describe aquí a quién va dirigido el texto y qué necesita decidir o entender.",
+  "fuentes": [
+    {
+      "tipo": "Ejemplo: precio, plan o límite de un producto",
+      "fuente_1": "La página de precios del fabricante",
+      "fuente_2": "Otra página del fabricante (ayuda, condiciones) o una segunda lectura independiente de la misma tabla"
+    },
+    {
+      "tipo": "Ejemplo: una norma o ley",
+      "fuente_1": "El texto oficial (BOE, EUR-Lex o el boletín que toque)",
+      "fuente_2": "Otra página oficial (el ministerio, el organismo)"
+    },
+    {
+      "tipo": "Ejemplo: opiniones de usuarios",
+      "fuente_1": "Una plataforma de reseñas",
+      "fuente_2": "Otra plataforma distinta"
+    }
+  ],
+  "fuentes_prohibidas": ["blogs que no son la fuente primaria", "lo que el modelo recuerde"],
+  "cifras_libres": []
+}
