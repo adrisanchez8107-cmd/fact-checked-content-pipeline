@@ -17,6 +17,8 @@ import subprocess
 import sys
 import tempfile
 
+sys.stdout.reconfigure(encoding="utf-8")  # la consola de Windows (cp1252) no tiene los símbolos ✓ y ✗
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
 import comprobar  # noqa: E402
